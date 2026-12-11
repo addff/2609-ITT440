@@ -1,6 +1,6 @@
 # Team Palatau
 Team members
-Ahmad
-Akau
-Anon
-Ah Lok
+1. Ahmad
+1. Akau
+1. Anon
+1. Ah Lok
