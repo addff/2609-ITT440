@@ -1,0 +1,47 @@
+services:
+  coordinator:
+    build: .
+    container_name: coordinator
+    command: python coordinator.py
+    environment:
+      - JOB_N=2000000
+      - JOB_TASKS=40
+      - EXPECTED_WORKERS=3
+    ports:
+      - "5050:5050"
+    networks:
+      - pdc-net
+
+  worker1:
+    build: .
+    environment:
+      - COORD_HOST=coordinator
+      - WORKER_NAME=worker-1
+    depends_on:
+      - coordinator
+    networks:
+      - pdc-net
+
+  worker2:
+    build: .
+    environment:
+      - COORD_HOST=coordinator
+      - WORKER_NAME=worker-2
+    depends_on:
+      - coordinator
+    networks:
+      - pdc-net
+
+  worker3:
+    build: .
+    environment:
+      - COORD_HOST=coordinator
+      - WORKER_NAME=worker-3
+    depends_on:
+      - coordinator
+    networks:
+      - pdc-net
+
+networks:
+  pdc-net:
+    driver: bridge
