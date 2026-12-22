@@ -14,6 +14,28 @@
 
 ---
 
-In this project, we developed a Battleship Game in **C** and **Python**. The program runs on a Server-Client connection, and establish it using **TCP** (as the server needs to bind and listen to the clients all the time, to transmit data). The following diagram entails the communication process clearer.
+In this project, we developed a Battleship Game in both **C** and **Python**, communicating over a **TCP server-client architecture**. The servers continuously bind and listen for incoming client connections to enable real-time daat transmission. The diagram below illustrate the overall communication flow across the components.
 
-![ITT440 Comms Diagram](itt440diagram.png)
+![ITT440 Comms Diagram](imgs/itt440diagram.png)
+
+---
+
+Here are some screenshots from the programs made:
+
+### C Version
+
+![C Main Menu](imgs/cmainmen.png)
+
+![C Gameplay](imgs/cgameplay.png)
+
+### Python CLI Version
+
+![Python CLI Main Menu](imgs/pycmainmen.png)
+
+![Python CLI Gameplay](imgs/pycgameplay.png)
+
+### Python GUI Version
+
+![Python GUI Main Menu](imgs/pygmainmen.png)
+
+![Python GUI Gameplay](imgs/pyggameplay.png)
